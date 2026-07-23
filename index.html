@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html class="dark" lang="id">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Dwi Cahya Medika | Full-Stack Developer</title>
+    
+    <!-- Library & Fonts -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <!-- Tailwind Custom Config (Tetap di HTML karena menggunakan CDN) -->
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-dim": "#051424",
+              "on-surface": "#d4e4fa",
+              "on-surface-variant": "#c6c6cd",
+              "primary": "#bec6e0",
+              "primary-container": "#0f172a",
+              "secondary": "#adc6ff",
+              "secondary-container": "#0566d9",
+              "tertiary": "#d0bcff",
+              "tertiary-container": "#1e0052",
+            },
+            fontFamily: {
+              "headline": ["Montserrat", "sans-serif"],
+              "body": ["Inter", "sans-serif"],
+            }
+          },
+        },
+      }
+    </script>
+
+    <!-- Terhubung ke file CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="overflow-x-hidden font-body">
+
+    <!-- Efek Latar Belakang -->
+    <div class="fixed inset-0 -z-10 opacity-30 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-secondary-container/20 via-surface-dim to-surface-dim"></div>
+
+    <!-- Navigasi -->
+    <nav class="fixed top-0 w-full z-50 bg-[#051424]/70 backdrop-blur-xl border-b border-white/10 shadow-lg">
+        <div class="flex justify-between items-center px-8 md:px-16 h-20 max-w-7xl mx-auto">
+            <span class="font-headline text-2xl font-bold tracking-widest text-white">Dwi Cahya Medika</span>
+            <div class="hidden md:flex items-center gap-8 font-headline font-semibold">
+                <a class="text-primary border-b-2 border-primary pb-1" href="#home">Beranda</a>
+                <a class="text-on-surface-variant hover:text-white transition-colors duration-300" href="#expertise">Keahlian</a>
+                <a class="text-on-surface-variant hover:text-white transition-colors duration-300" href="#projects">Proyek</a>
+            </div>
+            <a href="#contact" class="primary-button px-6 py-2 rounded-full font-headline text-sm text-white font-bold tracking-wide">Hubungi Saya</a>
+        </div>
+    </nav>
+
+    <!-- Bagian Hero -->
+    <header id="home" class="relative min-h-screen flex flex-col justify-center px-8 md:px-16 pt-24 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center z-10 w-full">
+            <div class="text-left">
+                <h1 class="font-headline text-5xl md:text-7xl mb-6 tracking-tight font-bold">
+                    <span class="block text-white">Halo, Saya</span>
+                    <span class="block text-white">Dika.</span>
+                    <span class="gradient-text">Full-Stack Developer.</span>
+                </h1>
+                <p class="font-body text-lg md:text-xl text-on-surface-variant mb-8 max-w-xl leading-relaxed">
+                    Menggabungkan kedisiplinan tingkat tinggi dan keahlian persiapan yang matang dengan logika pemrograman modern. Saya membangun antarmuka pengguna yang menawan dan sistem <i>backend</i> yang kokoh.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#projects" class="primary-button px-8 py-3 rounded-full font-headline font-bold text-white shadow-lg flex items-center gap-2">
+                        Eksplorasi Karya <span class="material-symbols-outlined text-xl">arrow_downward</span>
+                    </a>
+                </div>
+            </div>
+            <div class="flex justify-center lg:justify-end relative">
+                <div class="photo-glow w-full max-w-md">
+                    <!-- Gunakan foto profil atau ilustrasi estetis di sini -->
+                    <div class="glass-card p-3 rounded-[2.5rem] overflow-hidden transform -rotate-2 hover:rotate-0 transition-transform duration-500">
+                        <img alt="Yuliana Workspace" class="w-full h-auto rounded-[2rem] object-cover aspect-[4/5] opacity-90" src="img/profile2.jpeg"/>
+                    </div>
+                    
+                    <!-- Lencana Dekoratif -->
+                    <div class="absolute -top-6 -right-6 glass-card p-4 rounded-xl flex items-center gap-3 shadow-2xl">
+                        <div class="w-3 h-3 bg-green-400 rounded-full animate-pulse"></div>
+                        <span class="font-headline font-bold text-xs text-white uppercase tracking-wider">Tersedia untuk Proyek</span>
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 glass-card p-4 rounded-xl flex flex-col shadow-2xl">
+                        <span class="font-headline font-bold text-2xl text-secondary"> MySQL</span>
+                        <span class="font-body text-xs text-on-surface-variant">Backend Architecture</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Bagian Keahlian -->
+    <section id="expertise" class="py-24 px-8 md:px-16 max-w-7xl mx-auto">
+        <div class="mb-16 text-center">
+            <h2 class="font-headline font-bold text-4xl mb-4 text-white">Fondasi & Keahlian</h2>
+            <div class="h-1 w-24 bg-secondary mx-auto rounded-full mb-6"></div>
+            <p class="font-body text-on-surface-variant max-w-2xl mx-auto text-lg">Dari persiapan operasional hingga penulisan kode tingkat lanjut, ini adalah pilar utama saya.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Keahlian 1: Frontend -->
+            <div class="glass-card p-10 rounded-2xl flex flex-col gap-6 relative overflow-hidden group">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-primary/10 rounded-full blur-2xl -translate-y-1/2 translate-x-1/2 group-hover:bg-primary/20 transition-colors"></div>
+                <div class="w-16 h-16 rounded-2xl bg-primary-container flex items-center justify-center shadow-lg border border-primary/20 group-hover:scale-110 transition-transform">
+                    <span class="material-symbols-outlined text-primary text-4xl">web</span>
+                </div>
+                <h3 class="font-headline font-bold text-2xl text-white">Frontend & UI/UX</h3>
+                <p class="font-body text-on-surface-variant">Membangun tampilan web yang interaktif dengan HTML, CSS, dan JavaScript, serta merancang antarmuka presisi menggunakan Figma.</p>
+            </div>
+
+            <!-- Keahlian 2: Backend -->
+            <div class="glass-card p-10 rounded-2xl flex flex-col gap-6 relative overflow-hidden group">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-secondary/10 rounded-full blur-2xl -translate-y-1/2 translate-x-1/2 group-hover:bg-secondary/20 transition-colors"></div>
+                <div class="w-16 h-16 rounded-2xl bg-secondary-container flex items-center justify-center shadow-lg border border-secondary/20 group-hover:scale-110 transition-transform">
+                    <span class="material-symbols-outlined text-secondary text-4xl">database</span>
+                </div>
+                <h3 class="font-headline font-bold text-2xl text-white">Backend System</h3>
+                <p class="font-body text-on-surface-variant">Penguasaan logika pemrograman menggunakan C# dan manajemen basis data menggunakan MySQL Command Line untuk arsitektur data yang aman.</p>
+            </div>
+
+            <!-- Keahlian 3: Operasional -->
+            <div class="glass-card p-10 rounded-2xl flex flex-col gap-6 relative overflow-hidden group">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-tertiary/10 rounded-full blur-2xl -translate-y-1/2 translate-x-1/2 group-hover:bg-tertiary/20 transition-colors"></div>
+                <div class="w-16 h-16 rounded-2xl bg-tertiary-container flex items-center justify-center shadow-lg border border-tertiary/20 group-hover:scale-110 transition-transform">
+                    <span class="material-symbols-outlined text-tertiary text-4xl">manage_accounts</span>
+                </div>
+                <h3 class="font-headline font-bold text-2xl text-white">Manajemen & Persiapan</h3>
+                <p class="font-body text-on-surface-variant">Etos kerja tinggi dari pengalaman industri. Ahli dalam MS Office, operasi komputer menyeluruh, dan eksekusi persiapan proyek yang sangat teliti.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Proyek -->
+    <section id="projects" class="py-24 px-8 md:px-16 max-w-7xl mx-auto bg-white/5 backdrop-blur-sm rounded-[3rem] my-12 border border-white/10 shadow-2xl">
+        <div class="mb-16 flex flex-col md:flex-row justify-between items-end gap-6">
+            <div>
+                <h2 class="font-headline font-bold text-4xl mb-2 text-white">Karya & Proyek</h2>
+                <p class="font-body text-lg text-on-surface-variant">Implementasi nyata dari ide dan logika.</p>
+            </div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            <!-- Proyek 1: Aplikasi Cafe -->
+            <!-- Proyek 1: Aplikasi SIAKAD -->
+            <!-- PERHATIKAN: Tag <a> dibuka di sini dan baru ditutup di paling bawah kartu -->
+            <a href="https://www.figma.com/design/xAznEtxrHt1HhRNOIILqh7/Untitled?node-id=0-1&t=3hbUSd5RwcDJOmZa-1" target="_blank" class="group relative overflow-hidden rounded-3xl glass-card aspect-video cursor-pointer block">
+                
+                <!-- Gambar Background -->
+                <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=2047&auto=format&fit=crop')] bg-cover bg-center transition-transform duration-700 group-hover:scale-110 opacity-60"></div>
+                
+                <!-- Efek Gelap -->
+                <div class="absolute inset-0 bg-gradient-to-t from-[#051424] via-[#051424]/60 to-transparent"></div>
+                
+                <!-- Konten Teks -->
+                <div class="absolute bottom-0 left-0 p-8 w-full transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                    <span class="font-headline font-bold text-sm text-secondary mb-2 block tracking-widest uppercase">Desain UI/UX & Interaktif</span>
+                    <h3 class="font-headline font-bold text-3xl text-white mb-4">Aplikasi SIAKAD</h3>
+                    <div class="flex gap-3">
+                        <span class="px-4 py-1.5 rounded-full border border-white/30 font-headline text-xs font-bold text-white backdrop-blur-md">Figma</span>
+                        <span class="px-4 py-1.5 rounded-full border border-white/30 font-headline text-xs font-bold text-white backdrop-blur-md">Varian Komponen</span>
+                    </div>
+                </div>
+                
+            </a> <!-- Tag <a> DITUTUP DI SINI -->
+
+            <!-- Proyek 2: Promo SMK Jambi -->
+            <div class="group relative overflow-hidden rounded-3xl glass-card aspect-video cursor-pointer">
+                <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center transition-transform duration-700 group-hover:scale-110 opacity-60"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-[#051424] via-[#051424]/60 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 p-8 w-full transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                    <span class="font-headline font-bold text-sm text-tertiary mb-2 block tracking-widest uppercase">Multimedia & Layout</span>
+                    <h3 class="font-headline font-bold text-3xl text-white mb-4">Promosi SMK PGRI 2 Jambi</h3>
+                    <div class="flex gap-3">
+                        <span class="px-4 py-1.5 rounded-full border border-white/30 font-headline text-xs font-bold text-white backdrop-blur-md">Video Script</span>
+                        <span class="px-4 py-1.5 rounded-full border border-white/30 font-headline text-xs font-bold text-white backdrop-blur-md">Visual Concept</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="w-full py-12 mt-20 border-t border-white/10 bg-[#020812]">
+        <div class="flex flex-col md:flex-row justify-between items-center px-8 md:px-16 max-w-7xl mx-auto gap-6">
+            <div class="text-center md:text-left">
+                <span class="font-headline font-bold text-2xl text-white block mb-2">DIKA.</span>
+                <p class="font-body text-on-surface-variant max-w-sm">
+                    Mari diskusikan bagaimana teknologi dan desain dapat menyederhanakan proses bisnis Anda.
+                </p>
+            </div>
+            <div class="flex gap-8 items-center font-headline font-semibold">
+                <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Instragram</a>
+                <a class="text-on-surface-variant hover:text-secondary transition-colors" href="https://github.com/dikamouse">GitHub</a>
+                <a class="text-on-surface-variant hover:text-secondary transition-colors" href="dikalisna03@gmail.com">Email Saya</a>
+            </div>
+            <div class="text-center md:text-right font-body text-sm text-on-surface-variant">
+                <p>© 2026 Dwi Cahya Medika. Jambi, Indonesia.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Terhubung ke file JS eksternal -->
+    <script src="script.js"></script>
+</body>
+</html>
